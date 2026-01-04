@@ -49,7 +49,7 @@ thirdparty/libgrapheme-3.0.0/libgrapheme.a:
 .PHONY: install
 install: $(BINDIR)/autocast-ui
 	mkdir -p $(PREFIX)/bin
-	install -m 644 $(BINDIR)/autocast-ui $(PREFIX)/bin
+	install -m 755 $(BINDIR)/autocast-ui $(PREFIX)/bin
 
 .PHONY: clean
 clean:
