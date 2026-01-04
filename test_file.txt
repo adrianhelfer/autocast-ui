@@ -1,0 +1,9 @@
+Metadata bundle "759306569" start.
+Persistent ID: 0x27a96b96.
+Album Name: "Some Great Reward (Deluxe)".
+Artist: "Mike Oldfielda • Video Available".
+Composer: "Martin Gore".
+Genre: "Pop".
+Title: "ẞ (2021 Remaster)".
+"core" "caps": 0x02
+Metadata bundle "759306569" end.

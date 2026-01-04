@@ -1,0 +1,4 @@
+#!/bin/sh
+cd thirdparty/libgrapheme-3.0.0
+./configure
+cd ../..

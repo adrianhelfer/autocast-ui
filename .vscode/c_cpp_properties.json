@@ -3,9 +3,12 @@
         {
             "name": "Linux",
             "includePath": [
-                "${workspaceFolder}/**"
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/thirdparty/libgrapheme-3.0.0"
             ],
-            "defines": [],
+            "defines": [
+                "DISPLAY_USE_TERM=1"
+            ],
             "compilerPath": "/usr/bin/cc",
             "cStandard": "gnu23",
             "cppStandard": "gnu++23",
